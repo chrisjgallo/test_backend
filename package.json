@@ -1,0 +1,10 @@
+{
+  "name": "test_backend",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency task API for local testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
